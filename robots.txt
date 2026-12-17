@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mikulskigliwice.github.io/holmech/sitemap.xml
